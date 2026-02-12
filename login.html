@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Banking Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <h2 onclick="window.location.href='index.html'"><i class="ri-bank-fill"></i> Secure Bank</h2>
+    </header>
+
+    <!-- ====================== LOGIN SECTION ===================== -->
+    <section class="login_section">
+        <h1>Welcome back</h1>
+
+        <form class="login_form">
+            <label for="username">Username / Email</label>
+            <input type="text" id="username" placeholder="Enter your username or email" class="input_placeholder_change" data-input="gayathri@1235gmail.com">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password" class="input_placeholder_change" data-input="..........">
+
+            <label class="remember_row" for="remember_me">
+                <input type="checkbox" id="remember_me">
+                <span>Remember me</span>
+            </label>
+
+            <button type="button" onclick="window.location.href='dashboard.html'">Login</button>
+        </form>
+
+        <a href="#" class="forgot_password">Forgot password?</a>
+    </section>
+    
+    <!-- ====================== JS ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>
